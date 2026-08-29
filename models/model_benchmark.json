@@ -1,0 +1,49 @@
+{
+  "best_model_name": "MLPRegressor",
+  "best_r2_score": 0.9975,
+  "dataset_samples": 3000,
+  "models": {
+    "GradientBoostingRegressor": {
+      "r2_score": 0.9957,
+      "rmse_n": 4.9979,
+      "mae_n": 2.1598,
+      "fit_time_sec": 3.599,
+      "inference_latency_ms": 0.014
+    },
+    "RandomForestRegressor": {
+      "r2_score": 0.9918,
+      "rmse_n": 6.8885,
+      "mae_n": 3.1318,
+      "fit_time_sec": 0.498,
+      "inference_latency_ms": 0.101
+    },
+    "ExtraTreesRegressor": {
+      "r2_score": 0.9941,
+      "rmse_n": 5.8234,
+      "mae_n": 2.771,
+      "fit_time_sec": 0.288,
+      "inference_latency_ms": 0.092
+    },
+    "MLPRegressor": {
+      "r2_score": 0.9975,
+      "rmse_n": 3.8104,
+      "mae_n": 2.2282,
+      "fit_time_sec": 2.674,
+      "inference_latency_ms": 0.026
+    },
+    "RidgeRegressor": {
+      "r2_score": 0.944,
+      "rmse_n": 17.9459,
+      "mae_n": 11.5184,
+      "fit_time_sec": 0.046,
+      "inference_latency_ms": 0.021
+    },
+    "SupportVectorRegressor": {
+      "r2_score": 0.8928,
+      "rmse_n": 24.8291,
+      "mae_n": 10.3411,
+      "fit_time_sec": 0.411,
+      "inference_latency_ms": 0.292
+    }
+  }
+}
